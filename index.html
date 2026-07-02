@@ -1,0 +1,462 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meghana Jadhav — IoT, Embedded & AI Developer</title>
+  <meta name="description" content="Portfolio of Meghana Jadhav — B.Tech E&TC student at PCCOE Pune. IoT, Embedded Systems, VLSI, AI and Software Development projects." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background layers -->
+  <div class="bg-mesh"></div>
+  <div class="bg-grain"></div>
+  <div class="bg-grid"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo" data-cursor="hover">
+      <span class="logo-mark">MJ</span>
+      <span class="logo-text">Meghana Jadhav</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about" data-cursor="hover">About</a></li>
+      <li><a href="#skills" data-cursor="hover">Skills</a></li>
+      <li><a href="#projects" data-cursor="hover">Projects</a></li>
+      <li><a href="#experience" data-cursor="hover">Experience</a></li>
+      <li><a href="#certifications" data-cursor="hover">Certifications</a></li>
+      <li><a href="#publications" data-cursor="hover">Publications</a></li>
+      <li><a href="#contact" data-cursor="hover">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <p class="hero-eyebrow" data-aos="fade-up" data-aos-duration="700">
+        <span class="pulse-dot"></span> Available for internships & collaborations
+      </p>
+      <h1 class="hero-title" data-aos="fade-up" data-aos-delay="120" data-aos-duration="800">
+        Hi, I'm <span class="gradient-text" id="typed"></span>
+      </h1>
+      <p class="hero-sub" data-aos="fade-up" data-aos-delay="240" data-aos-duration="800">
+        Third-year B.Tech Electronics &amp; Telecommunication student at PCCOE Pune —
+        engineering the intersection of <em>hardware</em> and <em>software intelligence</em>.
+      </p>
+      <div class="hero-cta" data-aos="fade-up" data-aos-delay="360" data-aos-duration="800">
+        <a href="#projects" class="btn btn-magnetic" data-cursor="hover">
+          <span class="btn-label">Explore My Work</span>
+          <span class="btn-glow"></span>
+          <i class="fa-solid fa-arrow-right btn-arrow"></i>
+        </a>
+        <a href="#contact" class="btn btn-ghost" data-cursor="hover">
+          <i class="fa-regular fa-paper-plane"></i>
+          <span>Let's Talk</span>
+        </a>
+      </div>
+
+      <div class="hero-stats" data-aos="fade-up" data-aos-delay="500" data-aos-duration="800">
+        <div class="stat"><span class="stat-num">4+</span><span class="stat-label">Projects Shipped</span></div>
+        <div class="stat"><span class="stat-num">6</span><span class="stat-label">Certifications</span></div>
+        <div class="stat"><span class="stat-num">1</span><span class="stat-label">Publication</span></div>
+        <div class="stat"><span class="stat-num">2</span><span class="stat-label">Months Interned</span></div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">Scroll</span>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-index">01 / About</span>
+      <h2 class="section-title">Where circuits meet <span class="gradient-text">code</span>.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-card glass" data-aos="fade-up" data-aos-delay="100">
+        <p>
+          I'm <strong>Meghana Jadhav</strong>, a third-year B.Tech student in Electronics &amp;
+          Telecommunication Engineering at <strong>Pimpri Chinchwad College of Engineering, Pune</strong>.
+          I love building things that live on both sides of the silicon — from ESP32-driven embedded
+          systems to Python-based AI pipelines.
+        </p>
+        <p>
+          My interests span <strong>IoT, Embedded Systems, VLSI, AI</strong> and
+          <strong>Software Development</strong>. I approach engineering with a systems mindset:
+          designing hardware that thinks, and writing software that respects the physics beneath it.
+        </p>
+        <p>
+          I'm actively looking to contribute to teams building innovative products in
+          embedded intelligence, sustainable technology, and applied AI.
+        </p>
+      </div>
+      <div class="about-side">
+        <div class="glass info-card" data-aos="fade-up" data-aos-delay="200">
+          <span class="info-label">Focus</span>
+          <span class="info-value">IoT · Embedded · AI · VLSI</span>
+        </div>
+        <div class="glass info-card" data-aos="fade-up" data-aos-delay="280">
+          <span class="info-label">Location</span>
+          <span class="info-value">Pune, Maharashtra, India</span>
+        </div>
+        <div class="glass info-card" data-aos="fade-up" data-aos-delay="360">
+          <span class="info-label">Degree</span>
+          <span class="info-value">B.Tech E&amp;TC · PCCOE</span>
+        </div>
+        <div class="glass info-card" data-aos="fade-up" data-aos-delay="440">
+          <span class="info-label">Currently</span>
+          <span class="info-value">Building &amp; learning in public</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-index">02 / Skills</span>
+      <h2 class="section-title">Tools of the <span class="gradient-text">trade</span>.</h2>
+    </div>
+
+    <div class="skills-groups">
+      <div class="skill-group" data-aos="fade-up">
+        <h3 class="skill-group-title"><i class="fa-solid fa-microchip"></i> Embedded &amp; Hardware</h3>
+        <div class="skills-grid">
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-code"></i><span>Embedded C</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-microchip"></i><span>ESP32</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-robot"></i><span>Arduino IDE</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-network-wired"></i><span>IoT</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-memory"></i><span>VLSI</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-circuit-board"></i><span>PCB Design</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-bolt"></i><span>Power Electronics</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group" data-aos="fade-up" data-aos-delay="120">
+        <h3 class="skill-group-title"><i class="fa-solid fa-brain"></i> AI, Data &amp; Software</h3>
+        <div class="skills-grid">
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-brands fa-python"></i><span>Python</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-table"></i><span>Pandas</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-square-root-variable"></i><span>NumPy</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-flask"></i><span>Scikit-Learn</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Generative AI</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-chart-line"></i><span>Data Analysis</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-shield-halved"></i><span>Cybersecurity</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group" data-aos="fade-up" data-aos-delay="240">
+        <h3 class="skill-group-title"><i class="fa-solid fa-gears"></i> Systems &amp; Modeling</h3>
+        <div class="skills-grid">
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-calculator"></i><span>MATLAB</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-diagram-project"></i><span>Simulink</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-sliders"></i><span>Control Systems</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-cube"></i><span>Model Design</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-solar-panel"></i><span>Solar &amp; EV</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-robot"></i><span>Robotics</span></div>
+          <div class="skill-badge tilt" data-cursor="hover"><i class="fa-solid fa-database"></i><span>Data Structures</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-index">03 / Projects</span>
+      <h2 class="section-title">Selected <span class="gradient-text">work</span>.</h2>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card tilt glass" data-aos="fade-up" data-cursor="hover">
+        <div class="project-icon"><i class="fa-solid fa-crosshairs"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Missile Guidance &amp; Target Tracking System</h3>
+          <p class="project-desc">
+            A MATLAB &amp; Python control-system model implementing trajectory prediction and
+            real-time target tracking. Simulated feedback mechanisms and system optimisation
+            to analyse targeting accuracy under dynamic conditions.
+          </p>
+          <div class="project-tags">
+            <span>MATLAB</span><span>Python</span><span>Control Systems</span><span>Mathematical Modeling</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-date"><i class="fa-regular fa-calendar"></i> Feb 2026 – Apr 2026</span>
+            <a href="https://github.com/meghanajadhav2006-ai" target="_blank" rel="noopener" class="project-link" data-cursor="hover" aria-label="View on GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card tilt glass" data-aos="fade-up" data-aos-delay="120" data-cursor="hover">
+        <div class="project-icon"><i class="fa-solid fa-ship"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Titanic Survival Prediction System</h3>
+          <p class="project-desc">
+            End-to-end ML pipeline predicting passenger survival on the Titanic dataset.
+            Handled missing values, feature encoding &amp; selection, trained Logistic Regression
+            and Decision Trees, and evaluated with classification metrics.
+          </p>
+          <div class="project-tags">
+            <span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-Learn</span><span>Data Science</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-date"><i class="fa-regular fa-calendar"></i> Mar 2026 – Apr 2026</span>
+            <a href="https://github.com/meghanajadhav2006-ai/Titanic-Survival-Prediction-System-" target="_blank" rel="noopener" class="project-link" data-cursor="hover" aria-label="View on GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card tilt glass" data-aos="fade-up" data-aos-delay="240" data-cursor="hover">
+        <div class="project-icon"><i class="fa-solid fa-microphone-lines"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Audio to Text Converter using ESP32</h3>
+          <p class="project-desc">
+            An embedded system on the ESP32 that captures speech through a microphone module
+            and converts it into text output in real time. Emphasised efficient data handling
+            and clean hardware–software integration for reliability.
+          </p>
+          <div class="project-tags">
+            <span>Embedded C</span><span>ESP32</span><span>IoT</span><span>Hardware Integration</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-date"><i class="fa-regular fa-calendar"></i> Embedded Systems</span>
+            <a href="https://github.com/meghanajadhav2006-ai" target="_blank" rel="noopener" class="project-link" data-cursor="hover" aria-label="View on GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card tilt glass" data-aos="fade-up" data-aos-delay="360" data-cursor="hover">
+        <div class="project-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Network Intrusion Detection System</h3>
+          <p class="project-desc">
+            Designed a network intrusion detection system that identifies malicious traffic
+            using data preprocessing and pattern-recognition methods. Classifies anomalies
+            and potential threats to strengthen real-time cyber-defence workflows.
+          </p>
+          <div class="project-tags">
+            <span>Cybersecurity</span><span>Pattern Recognition</span><span>Data Structures</span><span>Python</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-date"><i class="fa-regular fa-calendar"></i> Cybersecurity</span>
+            <a href="https://github.com/meghanajadhav2006-ai" target="_blank" rel="noopener" class="project-link" data-cursor="hover" aria-label="View on GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section" id="experience">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-index">04 / Experience</span>
+      <h2 class="section-title">Internships &amp; <span class="gradient-text">milestones</span>.</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-line"></div>
+
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass">
+          <div class="timeline-head">
+            <h3 class="timeline-role">Intern — Solar, EV Design &amp; Robotics</h3>
+            <span class="timeline-date">Jun 2024 — Jul 2024 · 2 mos</span>
+          </div>
+          <p class="timeline-company"><i class="fa-solid fa-building"></i> Shams Energy · Solapur, Maharashtra</p>
+          <p class="timeline-desc">
+            Gained industry exposure across photovoltaic systems, EV battery &amp; motor design,
+            and robotics automation. Strengthened practical understanding of renewable energy,
+            embedded systems, and sustainable technologies.
+          </p>
+          <div class="timeline-tags">
+            <span>Solar Energy</span><span>EV Design</span><span>Robotics</span><span>Power Electronics</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="150">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass">
+          <div class="timeline-head">
+            <h3 class="timeline-role">B.Tech — Electronics &amp; Telecommunication</h3>
+            <span class="timeline-date">Ongoing · 3rd Year</span>
+          </div>
+          <p class="timeline-company"><i class="fa-solid fa-graduation-cap"></i> Pimpri Chinchwad College of Engineering, Pune</p>
+          <p class="timeline-desc">
+            Building depth in embedded systems, VLSI, control systems and applied AI while
+            shipping personal projects at the intersection of hardware and software.
+          </p>
+          <div class="timeline-tags">
+            <span>E&amp;TC</span><span>VLSI</span><span>Embedded</span><span>AI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section class="section" id="certifications">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-index">05 / Certifications</span>
+      <h2 class="section-title">Continuous <span class="gradient-text">learning</span>.</h2>
+    </div>
+
+    <div class="cert-list">
+      <div class="cert-card glass" data-aos="fade-up" data-cursor="hover">
+        <div class="cert-main">
+          <h3>Cybersecurity Analyst</h3>
+          <p class="cert-issuer">Forage · Issued Jun 2026</p>
+          <div class="cert-tags"><span>Cybersecurity</span><span>Pattern Recognition</span><span>Cyber Threat Intelligence</span></div>
+        </div>
+        <i class="fa-solid fa-shield-halved cert-icon"></i>
+      </div>
+
+      <div class="cert-card glass" data-aos="fade-up" data-aos-delay="80" data-cursor="hover">
+        <div class="cert-main">
+          <h3>Data Analytics Job Simulation</h3>
+          <p class="cert-issuer">Deloitte · Issued Jun 2025</p>
+          <div class="cert-tags"><span>Data Analysis</span><span>Data Processing</span><span>Data Modeling</span><span>Data Presentation</span></div>
+        </div>
+        <i class="fa-solid fa-chart-column cert-icon"></i>
+      </div>
+
+      <div class="cert-card glass" data-aos="fade-up" data-aos-delay="160" data-cursor="hover">
+        <div class="cert-main">
+          <h3>Simulink Onramp</h3>
+          <p class="cert-issuer">MathWorks · Issued Oct 2025</p>
+          <div class="cert-tags"><span>Simulink</span><span>Model Design</span><span>Real-time Control Systems</span></div>
+        </div>
+        <i class="fa-solid fa-diagram-project cert-icon"></i>
+      </div>
+
+      <div class="cert-card glass" data-aos="fade-up" data-aos-delay="240" data-cursor="hover">
+        <div class="cert-main">
+          <h3>GenAI Powered Data Analytics Job Simulation</h3>
+          <p class="cert-issuer">Tata Group · Issued Jun 2025</p>
+          <div class="cert-tags"><span>Generative AI</span><span>Data Analysis</span><span>GenAI for Supply Chains</span></div>
+        </div>
+        <i class="fa-solid fa-wand-magic-sparkles cert-icon"></i>
+      </div>
+
+      <div class="cert-card glass" data-aos="fade-up" data-aos-delay="320" data-cursor="hover">
+        <div class="cert-main">
+          <h3>MATLAB Onramp</h3>
+          <p class="cert-issuer">MathWorks · Issued Oct 2025</p>
+          <div class="cert-tags"><span>MATLAB</span><span>Mathematical Modeling</span></div>
+        </div>
+        <i class="fa-solid fa-calculator cert-icon"></i>
+      </div>
+
+      <div class="cert-card glass" data-aos="fade-up" data-aos-delay="400" data-cursor="hover">
+        <div class="cert-main">
+          <h3>Embedded System Design using C Programming</h3>
+          <p class="cert-issuer">Maven Silicon · Issued May 2026</p>
+          <div class="cert-tags"><span>Embedded C</span><span>Embedded Systems</span></div>
+        </div>
+        <i class="fa-solid fa-microchip cert-icon"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section class="section" id="publications">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-index">06 / Publications</span>
+      <h2 class="section-title">Research &amp; <span class="gradient-text">writing</span>.</h2>
+    </div>
+
+    <div class="pub-list">
+      <article class="pub-card glass" data-aos="fade-up" data-cursor="hover">
+        <div class="pub-left">
+          <span class="pub-tag">Journal Paper</span>
+          <span class="pub-date">Apr 4, 2025</span>
+        </div>
+        <div class="pub-right">
+          <h3 class="pub-title">Smart Diary</h3>
+          <p class="pub-venue">IJAREEIE — International Journal of Advanced Research in Electrical, Electronics and Instrumentation Engineering</p>
+          <p class="pub-desc">
+            A smart diary integrating wireless charging, real-time GPS tracking and
+            fingerprint-based security. Built on Arduino, it delivers a compact solution
+            for charging, tracking and secure data management inside a single device.
+          </p>
+          <div class="pub-tags">
+            <span>Arduino</span><span>IoT</span><span>GPS Tracking</span><span>Biometric Security</span><span>Wireless Charging</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="contact-inner" data-aos="fade-up">
+      <span class="section-index center">07 / Contact</span>
+      <h2 class="contact-title">Let's build something <span class="gradient-text">brilliant</span>.</h2>
+      <p class="contact-sub">
+        Open to internships, research collaborations and hackathon teams.
+        The best conversations start with a hello.
+      </p>
+
+      <a href="mailto:meghanajadhav2006@gmail.com" class="btn btn-magnetic contact-cta" data-cursor="hover">
+        <span class="btn-label">Say Hello</span>
+        <span class="btn-glow"></span>
+        <i class="fa-regular fa-paper-plane btn-arrow"></i>
+      </a>
+
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/meghana-jadhav" target="_blank" rel="noopener" class="social-icon" data-cursor="hover" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com/meghanajadhav2006-ai" target="_blank" rel="noopener" class="social-icon" data-cursor="hover" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="mailto:meghanajadhav2006@gmail.com" class="social-icon" data-cursor="hover" aria-label="Email">
+          <i class="fa-regular fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Meghana Jadhav. Crafted with obsessive attention to detail.</p>
+    </footer>
+  </section>
+
+  <!-- Libraries -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
